@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "lists": [
   {
    "id": "harry-potter-films",
@@ -446,7 +446,7 @@
      "id": "m129",
      "name": "Spirited Away",
      "note": "2001",
-     "poster": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
+     "poster": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
     },
     {
      "id": "m15370",
@@ -3138,13 +3138,6 @@
      "sq": true
     },
     {
-     "id": "a369bf9b7-87e3-48f1-9b8e-03033428cb3e",
-     "name": "Dig Me In: A Dig Me Out Covers Album",
-     "note": "2022",
-     "img": "https://coverartarchive.org/release-group/369bf9b7-87e3-48f1-9b8e-03033428cb3e/front-250",
-     "sq": true
-    },
-    {
      "id": "aebfca4fe-da13-4edc-818a-1facf255d0fc",
      "name": "Little Rope",
      "note": "2024",
@@ -5690,36 +5683,36 @@
     {
      "id": "cchristopher-cross-christopher-cross",
      "name": "Christopher Cross",
-     "note": "Christopher Cross, 1979",
-     "img": "https://coverartarchive.org/release-group/f74eeaf0-6415-378e-a4bf-79ca3937b9e3/front-250",
+     "note": "Christopher Cross",
+     "img": null,
      "sq": true
     },
     {
      "id": "cjohn-lennon-double-fantasy",
      "name": "Double Fantasy",
-     "note": "John Lennon, 1980",
-     "img": "https://coverartarchive.org/release-group/790ec782-7344-366c-af67-4a427bcaf991/front-250",
+     "note": "John Lennon",
+     "img": null,
      "sq": true
     },
     {
      "id": "ctoto-toto-iv",
      "name": "Toto IV",
-     "note": "Toto, 1982",
-     "img": "https://coverartarchive.org/release-group/0d70d25f-a64a-3eed-8b26-13fe068a4519/front-250",
+     "note": "Toto",
+     "img": null,
      "sq": true
     },
     {
      "id": "cmichael-jackson-thriller",
      "name": "Thriller",
-     "note": "Michael Jackson, 1982",
-     "img": "https://coverartarchive.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37/front-250",
+     "note": "Michael Jackson",
+     "img": null,
      "sq": true
     },
     {
      "id": "clionel-richie-can-t-slow-down",
      "name": "Can't Slow Down",
-     "note": "Lionel Richie, 1983",
-     "img": "https://coverartarchive.org/release-group/cccdb1a1-333d-30e1-9486-81b8113e608a/front-250",
+     "note": "Lionel Richie",
+     "img": null,
      "sq": true
     },
     {
@@ -5880,8 +5873,8 @@
     {
      "id": "cray-charles-genius-loves-company",
      "name": "Genius Loves Company",
-     "note": "Ray Charles, 2004",
-     "img": "https://coverartarchive.org/release-group/775273bc-8a5b-3de7-8eb5-6c1ab4de8b68/front-250",
+     "note": "Ray Charles",
+     "img": null,
      "sq": true
     },
     {
@@ -5940,8 +5933,8 @@
     {
      "id": "cadele-21",
      "name": "21",
-     "note": "Adele, 2011",
-     "img": "https://coverartarchive.org/release-group/e4174758-d333-4a8e-a31f-dd0edd51518e/front-250",
+     "note": "Adele",
+     "img": null,
      "sq": true
     },
     {
@@ -5982,8 +5975,8 @@
     {
      "id": "cbruno-mars-24k-magic",
      "name": "24K Magic",
-     "note": "Bruno Mars, 2016",
-     "img": "https://coverartarchive.org/release-group/80ea43b7-2c32-4a79-9fb0-8ff1761ebe09/front-250",
+     "note": "Bruno Mars",
+     "img": null,
      "sq": true
     },
     {
@@ -6042,8 +6035,8 @@
     {
      "id": "cmetallica-master-of-puppets",
      "name": "Master of Puppets",
-     "note": "Metallica",
-     "img": null,
+     "note": "Metallica, 1986",
+     "img": "https://coverartarchive.org/release-group/3d00fb45-f8ab-3436-a8e1-b4bfc4d66913/front-250",
      "sq": true
     },
     {
@@ -6063,15 +6056,15 @@
     {
      "id": "cmetallica-metallica",
      "name": "Metallica",
-     "note": "Metallica, 1991",
-     "img": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front-250",
+     "note": "Metallica",
+     "img": null,
      "sq": true
     },
     {
      "id": "cpantera-vulgar-display-of-power",
      "name": "Vulgar Display of Power",
-     "note": "Pantera, 1992",
-     "img": "https://coverartarchive.org/release-group/814e0b20-6884-31c5-9d99-d215f048cfd6/front-250",
+     "note": "Pantera",
+     "img": null,
      "sq": true
     },
     {
@@ -6390,8 +6383,8 @@
     {
      "id": "cbackstreet-boys-millennium",
      "name": "Millennium",
-     "note": "Backstreet Boys",
-     "img": null,
+     "note": "Backstreet Boys, 1999",
+     "img": "https://coverartarchive.org/release-group/a8fb6ac6-a659-320f-8736-87b52ad65e3a/front-250",
      "sq": true
     },
     {
@@ -6594,8 +6587,8 @@
     {
      "id": "cpearl-jam-ten",
      "name": "Ten",
-     "note": "Pearl Jam, 1991",
-     "img": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front-250",
+     "note": "Pearl Jam",
+     "img": null,
      "sq": true
     },
     {
@@ -7509,7 +7502,7 @@
      "id": "t95479",
      "name": "JUJUTSU KAISEN",
      "note": "2020",
-     "poster": "/6qQzMJG27XOJsyAEEIisoJB45j2.jpg"
+     "poster": "/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg"
     },
     {
      "id": "t120089",
@@ -8212,7 +8205,7 @@
      "id": "t24835",
      "name": "Clannad",
      "note": "2007",
-     "poster": "/jPBMYp4ddXkGJDSxxmaKBjzv2r3.jpg"
+     "poster": "/2Js34XrgobWACykMn3kAmHSYmOf.jpg"
     },
     {
      "id": "t42916",
@@ -8254,7 +8247,7 @@
      "id": "t82739",
      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
      "note": "2018",
-     "poster": "/fbqDG7GjodvaNecgv1q8kfSNPl5.jpg"
+     "poster": "/bZ7ih7sC7VJ7Lmm6177lqwXt5PI.jpg"
     },
     {
      "id": "t85991",
@@ -11674,7 +11667,7 @@
      "id": "p210695",
      "name": "Jackson Avery",
      "note": "Jesse Williams",
-     "poster": "/m5Hfhph3XA7RvXMkHSAhxWEQwID.jpg"
+     "poster": "/hygNTzn3Ml92ear4ltTPYo5Pp2G.jpg"
     },
     {
      "id": "p81684",
@@ -15118,13 +15111,13 @@
      "id": "p66745",
      "name": "Anya",
      "note": "Emma Caulfield Ford",
-     "poster": "/tYQURD5pl4iGHjyA2yVwmmhaoPt.jpg"
+     "poster": "/Ap3DUyETtng7XqhirydOpo0YgM5.jpg"
     },
     {
      "id": "p49961",
      "name": "Dawn Summers",
      "note": "Michelle Trachtenberg",
-     "poster": "/8eb8ts6E7gM5SgEFn8VcXfGc39r.jpg"
+     "poster": "/5jrc309hMc5QPaXyS2sT1Bjcf3Q.jpg"
     },
     {
      "id": "p126502",
@@ -15890,7 +15883,7 @@
      "id": "m27205",
      "name": "Inception",
      "note": "2010",
-     "poster": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg"
+     "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg"
     },
     {
      "id": "m70160",
@@ -15997,7 +15990,7 @@
      "id": "m70981",
      "name": "Prometheus",
      "note": "2012",
-     "poster": "/qsYQflQhOuhDpQ0W2aOcwqgDAeI.jpg"
+     "poster": "/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg"
     },
     {
      "id": "m72190",
@@ -16312,7 +16305,7 @@
      "id": "m297762",
      "name": "Wonder Woman",
      "note": "2017",
-     "poster": "/v4ncgZjG2Zu8ZW5al1vIZTsSjqX.jpg"
+     "poster": "/lTAmu88GzRysbbA85ib2KB1jLGg.jpg"
     },
     {
      "id": "m374720",
@@ -16425,7 +16418,7 @@
      "id": "m49017",
      "name": "Dracula Untold",
      "note": "2014",
-     "poster": "/m5h3NtZ2ZfryIHl1MvatmANvIqQ.jpg"
+     "poster": "/bR5WxAytrI8fgoxNhaxey6bxicZ.jpg"
     },
     {
      "id": "m526896",
@@ -17462,7 +17455,8 @@
     {
      "id": "bthe-cuckoo-s-calling-robert-galbraith",
      "name": "The Cuckoo's Calling",
-     "note": "Robert Galbraith"
+     "note": "Robert Galbraith",
+     "img": "https://covers.openlibrary.org/b/id/15284794-M.jpg"
     },
     {
      "id": "bbig-little-lies-liane-moriarty",
@@ -18208,7 +18202,7 @@
      "id": "bthe-deal-elle-kennedy",
      "name": "The Deal",
      "note": "Elle Kennedy, 2015",
-     "img": "https://covers.openlibrary.org/b/id/15217419-M.jpg"
+     "img": "https://covers.openlibrary.org/b/id/10201611-M.jpg"
     },
     {
      "id": "bgame-changer-rachel-reid",
@@ -18949,7 +18943,7 @@
      "id": "m27205",
      "name": "Inception",
      "note": "2010",
-     "poster": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg"
+     "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg"
     },
     {
      "id": "m68718",
@@ -20814,7 +20808,7 @@
      "id": "m70981",
      "name": "Prometheus",
      "note": "2012",
-     "poster": "/qsYQflQhOuhDpQ0W2aOcwqgDAeI.jpg"
+     "poster": "/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg"
     },
     {
      "id": "m147441",
@@ -20903,7 +20897,7 @@
      "id": "m27205",
      "name": "Inception",
      "note": "2010",
-     "poster": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg"
+     "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg"
     },
     {
      "id": "m49026",
@@ -21996,7 +21990,7 @@
      "id": "m129",
      "name": "Spirited Away",
      "note": "2001",
-     "poster": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
+     "poster": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
     },
     {
      "id": "m585",
@@ -22091,7 +22085,7 @@
      "id": "m27205",
      "name": "Inception",
      "note": "2010",
-     "poster": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg"
+     "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg"
     },
     {
      "id": "m12445",
@@ -23951,7 +23945,7 @@
      "id": "m2649",
      "name": "The Game",
      "note": "1997",
-     "poster": "/eRInC7NTiDkt6dnm7Ryzu4hQZEs.jpg"
+     "poster": "/4UOa079915QjiTA2u5hT2yKVgUu.jpg"
     },
     {
      "id": "m2118",
@@ -24272,7 +24266,7 @@
      "id": "m8871",
      "name": "How the Grinch Stole Christmas",
      "note": "2000",
-     "poster": "/1WZbbPApEivA421gCOluuzMMKCk.jpg"
+     "poster": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
     },
     {
      "id": "m9741",
@@ -24355,7 +24349,7 @@
      "id": "m129",
      "name": "Spirited Away",
      "note": "2001",
-     "poster": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
+     "poster": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
     },
     {
      "id": "m1933",
@@ -25258,7 +25252,7 @@
      "id": "m27205",
      "name": "Inception",
      "note": "2010",
-     "poster": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg"
+     "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg"
     },
     {
      "id": "m27578",
@@ -25436,7 +25430,7 @@
      "id": "m70981",
      "name": "Prometheus",
      "note": "2012",
-     "poster": "/qsYQflQhOuhDpQ0W2aOcwqgDAeI.jpg"
+     "poster": "/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg"
     },
     {
      "id": "m62177",
@@ -25953,7 +25947,7 @@
      "id": "m297762",
      "name": "Wonder Woman",
      "note": "2017",
-     "poster": "/v4ncgZjG2Zu8ZW5al1vIZTsSjqX.jpg"
+     "poster": "/lTAmu88GzRysbbA85ib2KB1jLGg.jpg"
     },
     {
      "id": "m339403",
@@ -26588,7 +26582,7 @@
      "id": "hrenesmee-cullen",
      "name": "Renesmee Cullen",
      "note": "Mackenzie Foy",
-     "poster": "/ga2HkX7gBjjXooegTu9cLgXy9nE.jpg"
+     "poster": "/6n8yZKJ3YHkm4Ds3zNjJpankHUk.jpg"
     }
    ]
   },
