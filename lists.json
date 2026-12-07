@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "lists": [
   {
    "id": "harry-potter-films",
@@ -219,13 +219,13 @@
      "id": "m658",
      "name": "Goldfinger",
      "note": "1964",
-     "poster": "/aKNFzaqQgPzsGXnsMc4kJH5hFIV.jpg"
+     "poster": "/hsHVGBINg9bactVjE91wFBgd51J.jpg"
     },
     {
      "id": "m660",
      "name": "Thunderball",
      "note": "1965",
-     "poster": "/wCc4qllaTDsQN8zgGkAgQrKO6N9.jpg"
+     "poster": "/xqwIF0mOCoXUr5HAGXSOLisrMUj.jpg"
     },
     {
      "id": "m667",
@@ -3591,6 +3591,13 @@
      "note": "2014",
      "img": "https://coverartarchive.org/release-group/c78abbe0-82a4-4868-9344-401ec34f5b69/front-250",
      "sq": true
+    },
+    {
+     "id": "ad09a04a4-9abc-46a9-825c-104d994dc10c",
+     "name": "Thriller 25 - Super Deluxe Edition",
+     "note": "2018",
+     "img": null,
+     "sq": true
     }
    ]
   },
@@ -5683,36 +5690,36 @@
     {
      "id": "cchristopher-cross-christopher-cross",
      "name": "Christopher Cross",
-     "note": "Christopher Cross",
-     "img": null,
+     "note": "Christopher Cross, 1979",
+     "img": "https://coverartarchive.org/release-group/f74eeaf0-6415-378e-a4bf-79ca3937b9e3/front-250",
      "sq": true
     },
     {
      "id": "cjohn-lennon-double-fantasy",
      "name": "Double Fantasy",
-     "note": "John Lennon",
-     "img": null,
+     "note": "John Lennon, 1980",
+     "img": "https://coverartarchive.org/release-group/790ec782-7344-366c-af67-4a427bcaf991/front-250",
      "sq": true
     },
     {
      "id": "ctoto-toto-iv",
      "name": "Toto IV",
-     "note": "Toto",
-     "img": null,
+     "note": "Toto, 1982",
+     "img": "https://coverartarchive.org/release-group/0d70d25f-a64a-3eed-8b26-13fe068a4519/front-250",
      "sq": true
     },
     {
      "id": "cmichael-jackson-thriller",
      "name": "Thriller",
-     "note": "Michael Jackson",
-     "img": null,
+     "note": "Michael Jackson, 1982",
+     "img": "https://coverartarchive.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37/front-250",
      "sq": true
     },
     {
      "id": "clionel-richie-can-t-slow-down",
      "name": "Can't Slow Down",
-     "note": "Lionel Richie",
-     "img": null,
+     "note": "Lionel Richie, 1983",
+     "img": "https://coverartarchive.org/release-group/cccdb1a1-333d-30e1-9486-81b8113e608a/front-250",
      "sq": true
     },
     {
@@ -5873,8 +5880,8 @@
     {
      "id": "cray-charles-genius-loves-company",
      "name": "Genius Loves Company",
-     "note": "Ray Charles",
-     "img": null,
+     "note": "Ray Charles, 2004",
+     "img": "https://coverartarchive.org/release-group/775273bc-8a5b-3de7-8eb5-6c1ab4de8b68/front-250",
      "sq": true
     },
     {
@@ -5933,8 +5940,8 @@
     {
      "id": "cadele-21",
      "name": "21",
-     "note": "Adele",
-     "img": null,
+     "note": "Adele, 2011",
+     "img": "https://coverartarchive.org/release-group/e4174758-d333-4a8e-a31f-dd0edd51518e/front-250",
      "sq": true
     },
     {
@@ -5975,8 +5982,8 @@
     {
      "id": "cbruno-mars-24k-magic",
      "name": "24K Magic",
-     "note": "Bruno Mars",
-     "img": null,
+     "note": "Bruno Mars, 2016",
+     "img": "https://coverartarchive.org/release-group/80ea43b7-2c32-4a79-9fb0-8ff1761ebe09/front-250",
      "sq": true
     },
     {
@@ -6056,15 +6063,15 @@
     {
      "id": "cmetallica-metallica",
      "name": "Metallica",
-     "note": "Metallica",
-     "img": null,
+     "note": "Metallica, 1991",
+     "img": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front-250",
      "sq": true
     },
     {
      "id": "cpantera-vulgar-display-of-power",
      "name": "Vulgar Display of Power",
-     "note": "Pantera",
-     "img": null,
+     "note": "Pantera, 1992",
+     "img": "https://coverartarchive.org/release-group/814e0b20-6884-31c5-9d99-d215f048cfd6/front-250",
      "sq": true
     },
     {
@@ -6587,8 +6594,8 @@
     {
      "id": "cpearl-jam-ten",
      "name": "Ten",
-     "note": "Pearl Jam",
-     "img": null,
+     "note": "Pearl Jam, 1991",
+     "img": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front-250",
      "sq": true
     },
     {
@@ -7985,7 +7992,7 @@
      "id": "t12143",
      "name": "Azumanga Daioh",
      "note": "2002",
-     "poster": "/j6uCwt9EvK4a2jiFdFMGfNEGdq6.jpg"
+     "poster": "/rvKqdJUmTjx99sOapCrTjIvwYP2.jpg"
     },
     {
      "id": "t53787",
@@ -15117,7 +15124,7 @@
      "id": "p49961",
      "name": "Dawn Summers",
      "note": "Michelle Trachtenberg",
-     "poster": "/5jrc309hMc5QPaXyS2sT1Bjcf3Q.jpg"
+     "poster": "/8eb8ts6E7gM5SgEFn8VcXfGc39r.jpg"
     },
     {
      "id": "p126502",
@@ -15349,7 +15356,7 @@
      "id": "hecho",
      "name": "Echo",
      "note": "Dollhouse",
-     "poster": "/lvu4Vo9GL7uOjtU59MDiy3QDPAZ.jpg"
+     "poster": "/bNy4TSYriOsSbn13LNZaYSzKS1K.jpg"
     },
     {
      "id": "htopher-brink",
@@ -15379,7 +15386,7 @@
      "id": "hpenny",
      "name": "Penny",
      "note": "Dr. Horrible's Sing-Along Blog",
-     "poster": "/wnggOc7HCXvjOGMbqxTftQbX6t5.jpg"
+     "poster": "/k6ze5kedlC9RtmTH3rf4QFhODqc.jpg"
     },
     {
      "id": "hmoist",
@@ -17416,7 +17423,7 @@
      "id": "bthe-name-of-the-rose-umberto-eco",
      "name": "The Name of the Rose",
      "note": "Umberto Eco",
-     "img": "https://covers.openlibrary.org/b/id/15023290-M.jpg"
+     "img": "https://covers.openlibrary.org/b/id/15329484-M.jpg"
     }
    ]
   },
@@ -17432,7 +17439,8 @@
     {
      "id": "bthe-girl-with-the-dragon-tattoo-stieg-larsson",
      "name": "The Girl with the Dragon Tattoo",
-     "note": "Stieg Larsson"
+     "note": "Stieg Larsson",
+     "img": "https://covers.openlibrary.org/b/id/15410621-M.jpg"
     },
     {
      "id": "bstill-life-louise-penny",
@@ -19050,7 +19058,7 @@
      "id": "m13811",
      "name": "Knowing",
      "note": "2009",
-     "poster": "/OG0mxQt4YaNIWiz8EKJSHe9lPh.jpg"
+     "poster": "/nO9gTGDNdYnPr9ILKNQmk6EVTVR.jpg"
     },
     {
      "id": "m23483",
@@ -20980,7 +20988,7 @@
      "id": "m329",
      "name": "Jurassic Park",
      "note": "1993",
-     "poster": "/d9mtMGQDLANKieb9PbD3yK7xxzo.jpg"
+     "poster": "/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
     },
     {
      "id": "m424",
@@ -21883,7 +21891,7 @@
      "id": "m329",
      "name": "Jurassic Park",
      "note": "1993",
-     "poster": "/d9mtMGQDLANKieb9PbD3yK7xxzo.jpg"
+     "poster": "/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
     },
     {
      "id": "m424",
@@ -23505,7 +23513,7 @@
      "id": "m329",
      "name": "Jurassic Park",
      "note": "1993",
-     "poster": "/d9mtMGQDLANKieb9PbD3yK7xxzo.jpg"
+     "poster": "/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
     },
     {
      "id": "m9593",
@@ -24408,7 +24416,7 @@
      "id": "m1576",
      "name": "Resident Evil",
      "note": "2002",
-     "poster": "/1UKNef590A0ZaMnxsscIcWuK1Em.jpg"
+     "poster": "/uoXZOT9dGDtrZNgOSOOKOXlV4XT.jpg"
     },
     {
      "id": "m1894",
@@ -24955,7 +24963,7 @@
      "id": "m35",
      "name": "The Simpsons Movie",
      "note": "2007",
-     "poster": "/s3b8TZWwmkYc2KoJ5zk77qB6PzY.jpg"
+     "poster": "/gzb6P78zeFTnv9eoFYnaJ2YrZ5q.jpg"
     },
     {
      "id": "m2503",
