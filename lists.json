@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "lists": [
   {
    "id": "harry-potter-films",
@@ -95,7 +95,7 @@
      "id": "m177677",
      "name": "Mission: Impossible - Rogue Nation",
      "note": "2015",
-     "poster": "/mXwC63mlpijqllhoeGnKBGgPtBa.jpg"
+     "poster": "/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg"
     },
     {
      "id": "m353081",
@@ -4099,7 +4099,7 @@
      "id": "a84312c94-5d05-46dc-b94b-d98caa0534a3",
      "name": "Gorillaz: Deep Cuts",
      "note": "2023",
-     "img": null,
+     "img": "https://coverartarchive.org/release-group/84312c94-5d05-46dc-b94b-d98caa0534a3/front-250",
      "sq": true
     },
     {
@@ -5793,7 +5793,7 @@
      "id": "cwhitney-houston-the-bodyguard",
      "name": "The Bodyguard",
      "note": "Whitney Houston, 1992",
-     "img": null,
+     "img": "https://coverartarchive.org/release-group/95a67a17-5253-4b76-b84d-cdc0c76f547f/front-250",
      "sq": true
     },
     {
@@ -5880,8 +5880,8 @@
     {
      "id": "cray-charles-genius-loves-company",
      "name": "Genius Loves Company",
-     "note": "Ray Charles, 2004",
-     "img": "https://coverartarchive.org/release-group/775273bc-8a5b-3de7-8eb5-6c1ab4de8b68/front-250",
+     "note": "Ray Charles",
+     "img": null,
      "sq": true
     },
     {
@@ -5901,8 +5901,8 @@
     {
      "id": "cherbie-hancock-river-the-joni-letters",
      "name": "River: The Joni Letters",
-     "note": "Herbie Hancock, 2007",
-     "img": "https://coverartarchive.org/release-group/056a9f39-b5a6-338f-946f-4cc4e22ce1e7/front-250",
+     "note": "Herbie Hancock",
+     "img": null,
      "sq": true
     },
     {
@@ -6105,8 +6105,8 @@
     {
      "id": "cmastodon-leviathan",
      "name": "Leviathan",
-     "note": "Mastodon, 2004",
-     "img": "https://coverartarchive.org/release-group/7902c486-f670-3336-9850-b4112079d9e6/front-250",
+     "note": "Mastodon",
+     "img": null,
      "sq": true
     }
    ]
@@ -8111,7 +8111,7 @@
      "id": "t25760",
      "name": "Higurashi: When They Cry",
      "note": "2006",
-     "poster": "/z6GrUoKte5lzPxR7HWyiSLVieUC.jpg"
+     "poster": "/7SGQ6TiOlm0inQ5PBvaATAxZfh1.jpg"
     },
     {
      "id": "t16660",
@@ -11594,6 +11594,12 @@
      "poster": "/fB3XmJ4PRMGo28LxbvTHuYyL3gi.jpg"
     },
     {
+     "id": "p385220",
+     "name": "Sylvester Siler",
+     "note": "Dan Shea",
+     "poster": null
+    },
+    {
      "id": "p26048",
      "name": "Cameron Mitchell",
      "note": "Ben Browder",
@@ -11604,12 +11610,6 @@
      "name": "Hank Landry",
      "note": "Beau Bridges",
      "poster": "/Aiezvt0Uj2Ka9QVW3GvuRLkNS2V.jpg"
-    },
-    {
-     "id": "p385220",
-     "name": "Sylvester Siler",
-     "note": "Dan Shea",
-     "poster": null
     },
     {
      "id": "p26054",
@@ -13134,7 +13134,7 @@
      "id": "p51856",
      "name": "Pam Beesly",
      "note": "Jenna Fischer",
-     "poster": "/mfKRbOHTPNi9jFSthtjl4FGVZv6.jpg"
+     "poster": "/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
     },
     {
      "id": "p1230842",
@@ -15485,7 +15485,7 @@
     },
     {
      "id": "p2301682",
-     "name": "Lady Francesca Stirling",
+     "name": "Francesca Bridgerton",
      "note": "Hannah Dodd",
      "poster": "/74dHuedzHpVqEr0fVvi1o10MQnq.jpg"
     },
@@ -16025,7 +16025,7 @@
     },
     {
      "id": "m346364",
-     "name": "It",
+     "name": "IT",
      "note": "2017",
      "poster": "/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg"
     },
@@ -16119,6 +16119,12 @@
      "poster": "/oo2Q3T8juOYFh2G1YJ3oSMAfUyq.jpg"
     },
     {
+     "id": "m372058",
+     "name": "Your Name.",
+     "note": "2016",
+     "poster": "/vfJFJPepRKapMd5G2ro7klIRysq.jpg"
+    },
+    {
      "id": "m313369",
      "name": "La La Land",
      "note": "2016",
@@ -16135,12 +16141,6 @@
      "name": "Beauty and the Beast",
      "note": "2017",
      "poster": "/hKegSKIDep2ewJWPUQD7u0KqFIp.jpg"
-    },
-    {
-     "id": "m399055",
-     "name": "The Shape of Water",
-     "note": "2017",
-     "poster": "/9zfwPffUXpBrEP26yp0q1ckXDcj.jpg"
     }
    ],
    "group": "Genres",
@@ -17440,7 +17440,7 @@
      "id": "bthe-girl-with-the-dragon-tattoo-stieg-larsson",
      "name": "The Girl with the Dragon Tattoo",
      "note": "Stieg Larsson",
-     "img": "https://covers.openlibrary.org/b/id/15410621-M.jpg"
+     "img": "https://covers.openlibrary.org/b/id/15479019-M.jpg"
     },
     {
      "id": "bstill-life-louise-penny",
@@ -18135,8 +18135,7 @@
     {
      "id": "bpersepolis-marjane-satrapi",
      "name": "Persepolis",
-     "note": "Marjane Satrapi",
-     "img": "https://covers.openlibrary.org/b/id/12648921-M.jpg"
+     "note": "Marjane Satrapi"
     },
     {
      "id": "bblankets-craig-thompson",
@@ -18287,7 +18286,7 @@
      "id": "bbehind-the-net-stephanie-archer",
      "name": "Behind the Net",
      "note": "Stephanie Archer, 2023",
-     "img": "https://covers.openlibrary.org/b/id/15129866-M.jpg"
+     "img": "https://covers.openlibrary.org/b/id/15563421-M.jpg"
     },
     {
      "id": "bcollide-bal-khabra",
@@ -19034,7 +19033,7 @@
      "id": "m2059",
      "name": "National Treasure",
      "note": "2004",
-     "poster": "/jKbZBMRFpF2EfFuvrsDZ2uQYsEQ.jpg"
+     "poster": "/pxL6E4GBOPUG6CdkO9cUQN5VMwI.jpg"
     },
     {
      "id": "m1830",
@@ -21395,12 +21394,11 @@
     {
      "id": "wneil-gaiman",
      "name": "Neil Gaiman",
-     "img": "https://covers.openlibrary.org/a/olid/OL28127A-M.jpg"
+     "img": "https://covers.openlibrary.org/a/olid/OL53305A-M.jpg"
     },
     {
      "id": "wharuki-murakami",
-     "name": "Haruki Murakami",
-     "img": "https://covers.openlibrary.org/a/olid/OL382524A-M.jpg"
+     "name": "Haruki Murakami"
     },
     {
      "id": "wroald-dahl",
@@ -21536,8 +21534,7 @@
     },
     {
      "id": "wharuki-murakami",
-     "name": "Haruki Murakami",
-     "img": "https://covers.openlibrary.org/a/olid/OL382524A-M.jpg"
+     "name": "Haruki Murakami"
     },
     {
      "id": "wsalman-rushdie",
@@ -21592,8 +21589,7 @@
    "items": [
     {
      "id": "wl-m-montgomery",
-     "name": "L. M. Montgomery",
-     "img": "https://covers.openlibrary.org/a/olid/OL39485A-M.jpg"
+     "name": "L. M. Montgomery"
     },
     {
      "id": "wrobertson-davies",
@@ -22295,7 +22291,7 @@
      "id": "m9589",
      "name": "Christiane F.",
      "note": "1981",
-     "poster": "/2uNlG5V0l3X4UjEtRnPUWOGCGK9.jpg"
+     "poster": "/lDpiefHM2ferJh4wc1RMPUTVJMp.jpg"
     },
     {
      "id": "m11527",
@@ -23112,16 +23108,16 @@
      "poster": "/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg"
     },
     {
-     "id": "m709",
-     "name": "Licence to Kill",
-     "note": "1989",
-     "poster": "/8nzJve63EXA79HGAyidZwivZrQ2.jpg"
-    },
-    {
      "id": "m2978",
      "name": "Ghostbusters II",
      "note": "1989",
      "poster": "/iUZPi31KDP0n5ycpycEsvl51BdV.jpg"
+    },
+    {
+     "id": "m709",
+     "name": "Licence to Kill",
+     "note": "1989",
+     "poster": "/8nzJve63EXA79HGAyidZwivZrQ2.jpg"
     },
     {
      "id": "m268",
@@ -23537,7 +23533,7 @@
      "id": "m319",
      "name": "True Romance",
      "note": "1993",
-     "poster": "/AqlPzcILRi0IW0JodKp7pMMNEFt.jpg"
+     "poster": "/39lXk6ud6KiJgGbbWI2PUKS7y2.jpg"
     },
     {
      "id": "m9739",
@@ -23700,6 +23696,12 @@
    "title": "Biggest movies of 1995",
    "items": [
     {
+     "id": "m76",
+     "name": "Before Sunrise",
+     "note": "1995",
+     "poster": "/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg"
+    },
+    {
      "id": "m9737",
      "name": "Bad Boys",
      "note": "1995",
@@ -23746,12 +23748,6 @@
      "name": "The Usual Suspects",
      "note": "1995",
      "poster": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg"
-    },
-    {
-     "id": "m9603",
-     "name": "Clueless",
-     "note": "1995",
-     "poster": "/8AwVTcgpTnmeOs4TdTWqcFDXEsA.jpg"
     },
     {
      "id": "m807",
@@ -23846,7 +23842,7 @@
      "id": "m10545",
      "name": "The Hunchback of Notre Dame",
      "note": "1996",
-     "poster": "/dmMBtXuFzZzLYgeQXkOkg98w2Ak.jpg"
+     "poster": "/hImMgT9B27evYSRmfztqdDtX6qi.jpg"
     },
     {
      "id": "m602",
@@ -24084,7 +24080,7 @@
      "id": "m297",
      "name": "Meet Joe Black",
      "note": "1998",
-     "poster": "/fDPAjvfPMomkKF7cMRmL5Anak61.jpg"
+     "poster": "/baH1LWTmKooo35s9YXkGabDJJaG.jpg"
     },
     {
      "id": "m9487",
@@ -24256,7 +24252,7 @@
      "id": "m641",
      "name": "Requiem for a Dream",
      "note": "2000",
-     "poster": "/9BTwsLaMVHOGFlmsSlx5QYCaXb.jpg"
+     "poster": "/a1BrBoErndBAYEZZEJaotIJ6CE1.jpg"
     },
     {
      "id": "m1597",
@@ -24416,7 +24412,7 @@
      "id": "m1576",
      "name": "Resident Evil",
      "note": "2002",
-     "poster": "/uoXZOT9dGDtrZNgOSOOKOXlV4XT.jpg"
+     "poster": "/lYz5UzMJX6pNtu8yAOBxQ32L9Nm.jpg"
     },
     {
      "id": "m1894",
@@ -24990,16 +24986,16 @@
      "poster": "/6d5XOczc226jECq0LIX0siKtgHR.jpg"
     },
     {
-     "id": "m7326",
-     "name": "Juno",
-     "note": "2007",
-     "poster": "/jNIn2tVhpvFD6P9IojldI3mNYcn.jpg"
-    },
-    {
      "id": "m6479",
      "name": "I Am Legend",
      "note": "2007",
      "poster": "/fhbiz5BsGUVEZmzPP72SoPlbMz0.jpg"
+    },
+    {
+     "id": "m7345",
+     "name": "There Will Be Blood",
+     "note": "2007",
+     "poster": "/fa0RDkAlCec0STeMNAhPaF89q6U.jpg"
     }
    ]
   },
@@ -25971,7 +25967,7 @@
     },
     {
      "id": "m346364",
-     "name": "It",
+     "name": "IT",
      "note": "2017",
      "poster": "/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg"
     },
@@ -26173,7 +26169,7 @@
     },
     {
      "id": "m474350",
-     "name": "It Chapter Two",
+     "name": "IT Chapter Two",
      "note": "2019",
      "poster": "/zfE0R94v1E8cuKAerbskfD3VfUt.jpg"
     },
@@ -26590,7 +26586,7 @@
      "id": "hrenesmee-cullen",
      "name": "Renesmee Cullen",
      "note": "Mackenzie Foy",
-     "poster": "/6n8yZKJ3YHkm4Ds3zNjJpankHUk.jpg"
+     "poster": "/gW9BdiA9eooBWa5bzHWkV7rbTa8.jpg"
     }
    ]
   },
@@ -26607,7 +26603,7 @@
      "id": "hadam-west",
      "name": "Adam West",
      "note": "1966",
-     "poster": "/a3Yw8bb6AF7a8Zr7IyEZhZxWVWN.jpg"
+     "poster": "/xAB8LWfiyi9oIClMXFkvUwUoBYo.jpg"
     },
     {
      "id": "hmichael-keaton",
