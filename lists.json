@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "lists": [
   {
    "id": "harry-potter-films",
@@ -213,7 +213,7 @@
      "id": "m657",
      "name": "From Russia with Love",
      "note": "1963",
-     "poster": "/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg"
+     "poster": "/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg"
     },
     {
      "id": "m658",
@@ -285,7 +285,7 @@
      "id": "m36670",
      "name": "Never Say Never Again",
      "note": "1983",
-     "poster": "/zhoAL4o1STGgLbLxJ9r1ijfyHC9.jpg"
+     "poster": "/d2PHP7mhZ1t4cfYqvWuBvL1IJSd.jpg"
     },
     {
      "id": "m707",
@@ -5880,8 +5880,8 @@
     {
      "id": "cray-charles-genius-loves-company",
      "name": "Genius Loves Company",
-     "note": "Ray Charles",
-     "img": null,
+     "note": "Ray Charles, 2004",
+     "img": "https://coverartarchive.org/release-group/775273bc-8a5b-3de7-8eb5-6c1ab4de8b68/front-250",
      "sq": true
     },
     {
@@ -5901,8 +5901,8 @@
     {
      "id": "cherbie-hancock-river-the-joni-letters",
      "name": "River: The Joni Letters",
-     "note": "Herbie Hancock",
-     "img": null,
+     "note": "Herbie Hancock, 2007",
+     "img": "https://coverartarchive.org/release-group/056a9f39-b5a6-338f-946f-4cc4e22ce1e7/front-250",
      "sq": true
     },
     {
@@ -6105,8 +6105,8 @@
     {
      "id": "cmastodon-leviathan",
      "name": "Leviathan",
-     "note": "Mastodon",
-     "img": null,
+     "note": "Mastodon, 2004",
+     "img": "https://coverartarchive.org/release-group/7902c486-f670-3336-9850-b4112079d9e6/front-250",
      "sq": true
     }
    ]
@@ -6376,8 +6376,8 @@
     {
      "id": "cspice-girls-spice",
      "name": "Spice",
-     "note": "Spice Girls, 1996",
-     "img": "https://coverartarchive.org/release-group/4180845c-8700-3fda-af8f-0b9f3a932009/front-250",
+     "note": "Spice Girls",
+     "img": null,
      "sq": true
     },
     {
@@ -7479,7 +7479,7 @@
      "id": "t63926",
      "name": "One-Punch Man",
      "note": "2015",
-     "poster": "/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg"
+     "poster": "/3yvPziuLr2lT6DGP3M0jO7yjBVt.jpg"
     },
     {
      "id": "t65930",
@@ -11567,7 +11567,7 @@
      "id": "p26086",
      "name": "Daniel Jackson",
      "note": "Michael Shanks",
-     "poster": "/4YkOrSUmfKljqTMwGIo50oviKe1.jpg"
+     "poster": "/re2ii0D7GtDvoJWhB3K1EJ1wguH.jpg"
     },
     {
      "id": "p26085",
@@ -15374,7 +15374,7 @@
      "id": "hdr-horrible",
      "name": "Dr. Horrible",
      "note": "Dr. Horrible's Sing-Along Blog",
-     "poster": "/r2twLWLwDpKJ7JyhWsD1YsL7rJV.jpg"
+     "poster": "/rpdnM30mpwVapsQhwV2dLNEmFEL.jpg"
     },
     {
      "id": "hcaptain-hammer",
@@ -15499,7 +15499,7 @@
      "id": "p2223752",
      "name": "Kathani 'Kate' Sharma",
      "note": "Simone Ashley",
-     "poster": "/uSwyLJYhZM5Lk0cZSBM7wmLbKXH.jpg"
+     "poster": "/uL7t73kzhrRLY9ilNze1dYhHfg3.jpg"
     },
     {
      "id": "p1628687",
@@ -19250,12 +19250,6 @@
      "poster": "/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg"
     },
     {
-     "id": "m44264",
-     "name": "True Grit",
-     "note": "2010",
-     "poster": "/tCrB8pcjadZjsDk7rleGJaIv78k.jpg"
-    },
-    {
      "id": "m39538",
      "name": "Contagion",
      "note": "2011",
@@ -19290,6 +19284,12 @@
      "name": "Oppenheimer",
      "note": "2023",
      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+    },
+    {
+     "id": "m1368337",
+     "name": "The Odyssey",
+     "note": "2026",
+     "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     }
    ],
    "group": "Actors",
@@ -21130,7 +21130,7 @@
      "id": "m290825",
      "name": "Yoga Hosers",
      "note": "2016",
-     "poster": "/cc40P3lKEiK0H8ZSd8hmBBI0HEV.jpg"
+     "poster": "/clh8JYVV4CB5hdmj2hQmpBOspej.jpg"
     },
     {
      "id": "m440762",
@@ -22333,7 +22333,7 @@
      "id": "m10948",
      "name": "The Fox and the Hound",
      "note": "1981",
-     "poster": "/bbPEYD1z1DN13UJMr9sjhMh8DJx.jpg"
+     "poster": "/7KmyCPnfftFCN9qR97cfnYnDxXF.jpg"
     },
     {
      "id": "m36819",
@@ -22553,7 +22553,7 @@
      "id": "m36670",
      "name": "Never Say Never Again",
      "note": "1983",
-     "poster": "/zhoAL4o1STGgLbLxJ9r1ijfyHC9.jpg"
+     "poster": "/d2PHP7mhZ1t4cfYqvWuBvL1IJSd.jpg"
     },
     {
      "id": "m11336",
@@ -22660,7 +22660,7 @@
      "id": "m377",
      "name": "A Nightmare on Elm Street",
      "note": "1984",
-     "poster": "/b9rMHAAKISRmIonaQd9Cccx0S4X.jpg"
+     "poster": "/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg"
     },
     {
      "id": "m90",
@@ -23298,12 +23298,6 @@
      "poster": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
     },
     {
-     "id": "m879",
-     "name": "Hook",
-     "note": "1991",
-     "poster": "/a6rB1lGXoGms7gWxRfJneQmAjNV.jpg"
-    },
-    {
      "id": "m1541",
      "name": "Thelma & Louise",
      "note": "1991",
@@ -23368,6 +23362,12 @@
      "name": "The Addams Family",
      "note": "1991",
      "poster": "/qFf8anju5f2epI0my8RdwwIXFIP.jpg"
+    },
+    {
+     "id": "m879",
+     "name": "Hook",
+     "note": "1991",
+     "poster": "/a6rB1lGXoGms7gWxRfJneQmAjNV.jpg"
     },
     {
      "id": "m9319",
@@ -24270,7 +24270,7 @@
      "id": "m8871",
      "name": "How the Grinch Stole Christmas",
      "note": "2000",
-     "poster": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+     "poster": "/1WZbbPApEivA421gCOluuzMMKCk.jpg"
     },
     {
      "id": "m9741",
@@ -25226,7 +25226,7 @@
      "id": "m10191",
      "name": "How to Train Your Dragon",
      "note": "2010",
-     "poster": "/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg"
+     "poster": "/5MfK01Jpx6at2Q0bIxtwE6Cigmh.jpg"
     },
     {
      "id": "m23483",
@@ -26514,7 +26514,7 @@
      "id": "hedward-cullen",
      "name": "Edward Cullen",
      "note": "Robert Pattinson",
-     "poster": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+     "poster": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
     },
     {
      "id": "hjacob-black",
@@ -26645,7 +26645,7 @@
      "id": "hrobert-pattinson",
      "name": "Robert Pattinson",
      "note": "2022",
-     "poster": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+     "poster": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
     }
    ]
   },
