@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "lists": [
   {
    "id": "harry-potter-films",
@@ -738,7 +738,7 @@
      "id": "m1422",
      "name": "The Departed",
      "note": "2006",
-     "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+     "poster": "/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg"
     },
     {
      "id": "m44264",
@@ -3254,7 +3254,7 @@
      "id": "ab5b4bb4b-8ba5-3acf-88cb-4cae2699d8da",
      "name": "Hybrid Theory",
      "note": "2000",
-     "img": "https://coverartarchive.org/release-group/b5b4bb4b-8ba5-3acf-88cb-4cae2699d8da/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -4057,63 +4057,63 @@
      "id": "af959a46a-a136-3134-9412-6572b23fad95",
      "name": "Demon Days",
      "note": "2005",
-     "img": "https://coverartarchive.org/release-group/f959a46a-a136-3134-9412-6572b23fad95/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "a5a676824-18cd-4f7f-89f0-df21623e2042",
      "name": "Plastic Beach",
      "note": "2010",
-     "img": "https://coverartarchive.org/release-group/5a676824-18cd-4f7f-89f0-df21623e2042/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ad7dcf004-6ff8-491b-bd17-01eef10ebb72",
      "name": "The Fall",
      "note": "2010",
-     "img": "https://coverartarchive.org/release-group/d7dcf004-6ff8-491b-bd17-01eef10ebb72/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "a066f840f-e357-436f-bb0a-47ad7cfcd84a",
      "name": "Humanz",
      "note": "2017",
-     "img": "https://coverartarchive.org/release-group/066f840f-e357-436f-bb0a-47ad7cfcd84a/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "a593abbcc-0803-47ae-b0fc-e1f5666e9bbc",
      "name": "The Now Now",
      "note": "2018",
-     "img": "https://coverartarchive.org/release-group/593abbcc-0803-47ae-b0fc-e1f5666e9bbc/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "abd8866c2-3d48-4c4e-97d8-442ec2792b40",
      "name": "Song Machine, Season One: Strange Timez",
      "note": "2020",
-     "img": "https://coverartarchive.org/release-group/bd8866c2-3d48-4c4e-97d8-442ec2792b40/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "a84312c94-5d05-46dc-b94b-d98caa0534a3",
      "name": "Gorillaz: Deep Cuts",
      "note": "2023",
-     "img": "https://coverartarchive.org/release-group/84312c94-5d05-46dc-b94b-d98caa0534a3/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "a160bc106-a0d1-456e-b704-6f91b05dfa04",
      "name": "Cracker Island",
      "note": "2023",
-     "img": "https://coverartarchive.org/release-group/160bc106-a0d1-456e-b704-6f91b05dfa04/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ab82f59df-2659-4c23-a3b6-9eb2518b4327",
      "name": "The Mountain",
      "note": "2026",
-     "img": "https://coverartarchive.org/release-group/b82f59df-2659-4c23-a3b6-9eb2518b4327/front-250",
+     "img": null,
      "sq": true
     }
    ]
@@ -4491,7 +4491,7 @@
      "id": "gb50ee798-2b55-3c1b-9d67-f8d0d8395732",
      "name": "Wannabe",
      "note": "1996",
-     "img": "https://coverartarchive.org/release-group/b50ee798-2b55-3c1b-9d67-f8d0d8395732/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -4533,42 +4533,49 @@
      "id": "gaa8274d8-b201-4a1b-a03b-5e3d48f50f23",
      "name": "Spice Up Your Life",
      "note": "1997",
-     "img": "https://coverartarchive.org/release-group/aa8274d8-b201-4a1b-a03b-5e3d48f50f23/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "g3552c358-a897-3570-be8d-12deb3ceb15f",
      "name": "Too Much",
      "note": "1997",
-     "img": "https://coverartarchive.org/release-group/3552c358-a897-3570-be8d-12deb3ceb15f/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "gb245541b-41b7-3ad6-bb80-86028adeb3b3",
      "name": "Viva Forever",
      "note": "1998",
-     "img": "https://coverartarchive.org/release-group/b245541b-41b7-3ad6-bb80-86028adeb3b3/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "g8c66ffff-4f95-3d9b-9286-574123e6063d",
      "name": "Goodbye",
      "note": "1998",
-     "img": "https://coverartarchive.org/release-group/8c66ffff-4f95-3d9b-9286-574123e6063d/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "g2d7b5820-ea2f-434a-af7c-dd751b2fa25f",
      "name": "It’s Only Rock ’n’ Roll",
      "note": "1999",
-     "img": "https://coverartarchive.org/release-group/2d7b5820-ea2f-434a-af7c-dd751b2fa25f/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "g9efe465a-7752-3a17-bdc6-c008ce8fc63e",
      "name": "Holler / Let Love Lead the Way",
      "note": "2000",
-     "img": "https://coverartarchive.org/release-group/9efe465a-7752-3a17-bdc6-c008ce8fc63e/front-250",
+     "img": null,
+     "sq": true
+    },
+    {
+     "id": "ge49044b0-cc1b-45ae-8e02-e064d8de8cde",
+     "name": "Let Love Lead The Way",
+     "note": "2000",
+     "img": null,
      "sq": true
     },
     {
@@ -5684,14 +5691,14 @@
      "id": "cbilly-joel-52nd-street",
      "name": "52nd Street",
      "note": "Billy Joel, 1978",
-     "img": "https://coverartarchive.org/release-group/54e6b4a1-7a6a-3ead-b032-0912cfd49a1e/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cchristopher-cross-christopher-cross",
      "name": "Christopher Cross",
      "note": "Christopher Cross, 1979",
-     "img": "https://coverartarchive.org/release-group/f74eeaf0-6415-378e-a4bf-79ca3937b9e3/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5705,42 +5712,42 @@
      "id": "ctoto-toto-iv",
      "name": "Toto IV",
      "note": "Toto, 1982",
-     "img": "https://coverartarchive.org/release-group/0d70d25f-a64a-3eed-8b26-13fe068a4519/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cmichael-jackson-thriller",
      "name": "Thriller",
      "note": "Michael Jackson, 1982",
-     "img": "https://coverartarchive.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "clionel-richie-can-t-slow-down",
      "name": "Can't Slow Down",
      "note": "Lionel Richie, 1983",
-     "img": "https://coverartarchive.org/release-group/cccdb1a1-333d-30e1-9486-81b8113e608a/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cphil-collins-no-jacket-required",
      "name": "No Jacket Required",
      "note": "Phil Collins, 1985",
-     "img": "https://coverartarchive.org/release-group/86b4651b-a6ea-3ac2-ba99-dcac079938d2/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cpaul-simon-graceland",
      "name": "Graceland",
      "note": "Paul Simon, 1986",
-     "img": "https://coverartarchive.org/release-group/19847822-1430-3380-9cf1-bc45545b34ac/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cu2-the-joshua-tree",
      "name": "The Joshua Tree",
      "note": "U2, 1987",
-     "img": "https://coverartarchive.org/release-group/6f3e9fa6-be7a-3de8-a2b2-2072ece8a54d/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5765,7 +5772,7 @@
      "id": "cbonnie-raitt-nick-of-time",
      "name": "Nick of Time",
      "note": "Bonnie Raitt, 1989",
-     "img": "https://coverartarchive.org/release-group/182a8072-0513-3aa2-b812-9f7a9692731a/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5779,7 +5786,7 @@
      "id": "cnatalie-cole-unforgettable-with-love",
      "name": "Unforgettable... with Love",
      "note": "Natalie Cole, 1991",
-     "img": "https://coverartarchive.org/release-group/26e9dbcc-d124-38cd-a9ae-5db7f8ab2a73/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5793,35 +5800,35 @@
      "id": "cwhitney-houston-the-bodyguard",
      "name": "The Bodyguard",
      "note": "Whitney Houston, 1992",
-     "img": "https://coverartarchive.org/release-group/95a67a17-5253-4b76-b84d-cdc0c76f547f/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ctony-bennett-mtv-unplugged",
      "name": "MTV Unplugged",
-     "note": "Tony Bennett, 1994",
-     "img": "https://coverartarchive.org/release-group/58e075a7-d43e-34d7-a944-8b9fb0b46e68/front-250",
+     "note": "Tony Bennett",
+     "img": null,
      "sq": true
     },
     {
      "id": "calanis-morissette-jagged-little-pill",
      "name": "Jagged Little Pill",
-     "note": "Alanis Morissette, 1995",
-     "img": "https://coverartarchive.org/release-group/ee3d18ed-d6a8-37c7-a964-41bbdb6d59f1/front-250",
+     "note": "Alanis Morissette",
+     "img": null,
      "sq": true
     },
     {
      "id": "cceline-dion-falling-into-you",
      "name": "Falling into You",
-     "note": "Celine Dion, 1996",
-     "img": "https://coverartarchive.org/release-group/7c89982d-e6a6-3811-828d-5462a69f0ddf/front-250",
+     "note": "Celine Dion",
+     "img": null,
      "sq": true
     },
     {
      "id": "cbob-dylan-time-out-of-mind",
      "name": "Time Out of Mind",
      "note": "Bob Dylan, 1997",
-     "img": "https://coverartarchive.org/release-group/dad1dada-1fda-3186-beb7-3bc80e90f9e0/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5846,14 +5853,14 @@
      "id": "csantana-supernatural",
      "name": "Supernatural",
      "note": "Santana, 1999",
-     "img": "https://coverartarchive.org/release-group/70e23797-9da2-33bb-be6f-a85e7b581b69/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "csteely-dan-two-against-nature",
      "name": "Two Against Nature",
      "note": "Steely Dan, 2000",
-     "img": "https://coverartarchive.org/release-group/d8b5fa5e-0bbd-3764-829c-7f340648ce59/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5867,7 +5874,7 @@
      "id": "cnorah-jones-come-away-with-me",
      "name": "Come Away with Me",
      "note": "Norah Jones, 2002",
-     "img": "https://coverartarchive.org/release-group/6ccac9d2-22ed-33de-bd5d-f2aadcacf7f8/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5881,28 +5888,28 @@
      "id": "cray-charles-genius-loves-company",
      "name": "Genius Loves Company",
      "note": "Ray Charles, 2004",
-     "img": "https://coverartarchive.org/release-group/775273bc-8a5b-3de7-8eb5-6c1ab4de8b68/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cu2-how-to-dismantle-an-atomic-bomb",
      "name": "How to Dismantle an Atomic Bomb",
      "note": "U2, 2004",
-     "img": "https://coverartarchive.org/release-group/3ab33753-c16f-3e44-ae67-2fba4fd0e823/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cdixie-chicks-taking-the-long-way",
      "name": "Taking the Long Way",
      "note": "Dixie Chicks, 2006",
-     "img": "https://coverartarchive.org/release-group/49359749-f558-3566-b72b-00c1b5a2e328/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cherbie-hancock-river-the-joni-letters",
      "name": "River: The Joni Letters",
      "note": "Herbie Hancock, 2007",
-     "img": "https://coverartarchive.org/release-group/056a9f39-b5a6-338f-946f-4cc4e22ce1e7/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5927,7 +5934,7 @@
      "id": "ctaylor-swift-fearless",
      "name": "Fearless",
      "note": "Taylor Swift, 2008",
-     "img": "https://coverartarchive.org/release-group/63eba062-847c-3b73-8b0f-6baf27bba6fa/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5941,21 +5948,21 @@
      "id": "cadele-21",
      "name": "21",
      "note": "Adele, 2011",
-     "img": "https://coverartarchive.org/release-group/e4174758-d333-4a8e-a31f-dd0edd51518e/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cmumford-sons-babel",
      "name": "Babel",
      "note": "Mumford & Sons, 2012",
-     "img": "https://coverartarchive.org/release-group/9bc0a481-57e5-4d16-bb9c-049a974cc2b2/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cdaft-punk-random-access-memories",
      "name": "Random Access Memories",
      "note": "Daft Punk, 2013",
-     "img": "https://coverartarchive.org/release-group/aa997ea0-2936-40bd-884d-3af8a0e064dc/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5976,7 +5983,7 @@
      "id": "cadele-25",
      "name": "25",
      "note": "Adele, 2015",
-     "img": "https://coverartarchive.org/release-group/5537624c-3d2f-4f5c-8099-df916082c85c/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -5990,7 +5997,7 @@
      "id": "ckacey-musgraves-golden-hour",
      "name": "Golden Hour",
      "note": "Kacey Musgraves, 2018",
-     "img": "https://coverartarchive.org/release-group/56713bde-f9de-4097-bbe3-41d9d7af32c4/front-250",
+     "img": null,
      "sq": true
     }
    ]
@@ -6022,7 +6029,7 @@
      "id": "cmotorhead-ace-of-spades",
      "name": "Ace of Spades",
      "note": "Motörhead, 1980",
-     "img": "https://coverartarchive.org/release-group/51d51de2-0312-4798-8529-bed2ae2581c6/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6036,28 +6043,28 @@
      "id": "cdio-holy-diver",
      "name": "Holy Diver",
      "note": "Dio, 1983",
-     "img": "https://coverartarchive.org/release-group/4e7b34de-0d87-356a-a3da-b21f769b7d4d/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cmetallica-master-of-puppets",
      "name": "Master of Puppets",
      "note": "Metallica, 1986",
-     "img": "https://coverartarchive.org/release-group/3d00fb45-f8ab-3436-a8e1-b4bfc4d66913/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cslayer-reign-in-blood",
      "name": "Reign in Blood",
-     "note": "Slayer, 1986",
-     "img": "https://coverartarchive.org/release-group/dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24/front-250",
+     "note": "Slayer",
+     "img": null,
      "sq": true
     },
     {
      "id": "cmegadeth-rust-in-peace",
      "name": "Rust in Peace",
      "note": "Megadeth, 1990",
-     "img": "https://coverartarchive.org/release-group/19e7c9f3-7c4c-3a56-ba50-4156b39f76ca/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6071,7 +6078,7 @@
      "id": "cpantera-vulgar-display-of-power",
      "name": "Vulgar Display of Power",
      "note": "Pantera, 1992",
-     "img": "https://coverartarchive.org/release-group/814e0b20-6884-31c5-9d99-d215f048cfd6/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6085,7 +6092,7 @@
      "id": "copeth-blackwater-park",
      "name": "Blackwater Park",
      "note": "Opeth, 2001",
-     "img": "https://coverartarchive.org/release-group/1f4a9f6f-9621-3e46-977d-8503e8386768/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6099,14 +6106,14 @@
      "id": "cslipknot-iowa",
      "name": "Iowa",
      "note": "Slipknot, 2001",
-     "img": "https://coverartarchive.org/release-group/082c68eb-d993-36cf-9b32-6663cba2d052/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cmastodon-leviathan",
      "name": "Leviathan",
      "note": "Mastodon, 2004",
-     "img": "https://coverartarchive.org/release-group/7902c486-f670-3336-9850-b4112079d9e6/front-250",
+     "img": null,
      "sq": true
     }
    ]
@@ -6124,7 +6131,7 @@
      "id": "cmarvin-gaye-what-s-going-on",
      "name": "What's Going On",
      "note": "Marvin Gaye, 1971",
-     "img": "https://coverartarchive.org/release-group/c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6138,7 +6145,7 @@
      "id": "cjanet-jackson-rhythm-nation-1814",
      "name": "Rhythm Nation 1814",
      "note": "Janet Jackson, 1989",
-     "img": "https://coverartarchive.org/release-group/20aaac17-e4e8-373c-99cc-211321b82832/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6159,70 +6166,70 @@
      "id": "cerykah-badu-baduizm",
      "name": "Baduizm",
      "note": "Erykah Badu, 1997",
-     "img": "https://coverartarchive.org/release-group/45536412-c62c-34fc-9524-0bac1d2542c1/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cbrandy-never-say-never",
      "name": "Never Say Never",
      "note": "Brandy, 1998",
-     "img": "https://coverartarchive.org/release-group/60dc638c-2fb0-3d82-89c2-eb4c1ca2fd0f/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "clauryn-hill-the-miseducation-of-lauryn-hill",
      "name": "The Miseducation of Lauryn Hill",
      "note": "Lauryn Hill, 1998",
-     "img": "https://coverartarchive.org/release-group/8691d12c-abd8-385c-b1eb-d841190124f7/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cd-angelo-voodoo",
      "name": "Voodoo",
      "note": "D'Angelo, 2000",
-     "img": "https://coverartarchive.org/release-group/9605c075-c64c-366b-ad7f-ec98523fc162/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "caaliyah-aaliyah",
      "name": "Aaliyah",
      "note": "Aaliyah, 2001",
-     "img": "https://coverartarchive.org/release-group/3a86f3a6-2fa7-34b7-8ffc-6714cbbd46ac/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "calicia-keys-songs-in-a-minor",
      "name": "Songs in A Minor",
      "note": "Alicia Keys, 2001",
-     "img": "https://coverartarchive.org/release-group/5701e04b-efc2-3429-b8af-c6596f1d08cf/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cusher-confessions",
      "name": "Confessions",
      "note": "Usher, 2004",
-     "img": "https://coverartarchive.org/release-group/0ee013ee-5f59-35d5-b6b8-26a0cb3e4372/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cfrank-ocean-channel-orange",
      "name": "Channel Orange",
      "note": "Frank Ocean, 2012",
-     "img": "https://coverartarchive.org/release-group/f8f4167d-897c-4b25-a171-638374d1dfa4/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cbeyonce-lemonade",
      "name": "Lemonade",
      "note": "Beyoncé, 2016",
-     "img": "https://coverartarchive.org/release-group/c1f22e07-7bdf-4a4f-8b50-7747c1091ef6/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "csza-ctrl",
      "name": "Ctrl",
      "note": "SZA, 2017",
-     "img": "https://coverartarchive.org/release-group/8f892c1b-0709-4cf4-9711-493892a9eb9b/front-250",
+     "img": null,
      "sq": true
     }
    ]
@@ -6240,49 +6247,49 @@
      "id": "crun-d-m-c-raising-hell",
      "name": "Raising Hell",
      "note": "Run-D.M.C., 1986",
-     "img": "https://coverartarchive.org/release-group/a209c0a5-e9b2-37ff-a76d-df5bc405a0e8/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cpublic-enemy-it-takes-a-nation-of-millions-to-hold-us-back",
      "name": "It Takes a Nation of Millions to Hold Us Back",
      "note": "Public Enemy, 1988",
-     "img": "https://coverartarchive.org/release-group/01921d99-9d15-3fce-8734-46e58327cfb7/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cn-w-a-straight-outta-compton",
      "name": "Straight Outta Compton",
      "note": "N.W.A, 1988",
-     "img": "https://coverartarchive.org/release-group/fed1608d-80b7-38d2-aeb8-c6357f0d4c23/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ca-tribe-called-quest-the-low-end-theory",
      "name": "The Low End Theory",
      "note": "A Tribe Called Quest, 1991",
-     "img": "https://coverartarchive.org/release-group/c3733436-fcba-3c08-b082-d548df5c5139/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cdr-dre-the-chronic",
      "name": "The Chronic",
      "note": "Dr. Dre, 1992",
-     "img": "https://coverartarchive.org/release-group/ad444843-7160-33d7-b0c9-fc99f2c14a99/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cwu-tang-clan-enter-the-wu-tang-36-chambers",
      "name": "Enter the Wu-Tang (36 Chambers)",
      "note": "Wu-Tang Clan, 1993",
-     "img": "https://coverartarchive.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cnas-illmatic",
      "name": "Illmatic",
      "note": "Nas, 1994",
-     "img": "https://coverartarchive.org/release-group/28298e2c-4d70-3eed-a0f5-a3280c662b3d/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6296,7 +6303,7 @@
      "id": "c2pac-all-eyez-on-me",
      "name": "All Eyez on Me",
      "note": "2Pac, 1996",
-     "img": "https://coverartarchive.org/release-group/e2621417-9236-36b4-9f9e-376c416dc4b0/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6310,28 +6317,28 @@
      "id": "coutkast-aquemini",
      "name": "Aquemini",
      "note": "OutKast, 1998",
-     "img": "https://coverartarchive.org/release-group/eb655897-6cc5-3fc1-b9ed-5008eb80c682/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ceminem-the-marshall-mathers-lp",
      "name": "The Marshall Mathers LP",
      "note": "Eminem, 2000",
-     "img": "https://coverartarchive.org/release-group/b0fa91c8-0996-38f1-ab84-797f58d7c4eb/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cjay-z-the-blueprint",
      "name": "The Blueprint",
      "note": "Jay-Z, 2001",
-     "img": "https://coverartarchive.org/release-group/11ae8c9c-27c1-3308-9761-edb87c8f54ea/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ckanye-west-my-beautiful-dark-twisted-fantasy",
      "name": "My Beautiful Dark Twisted Fantasy",
      "note": "Kanye West, 2010",
-     "img": "https://coverartarchive.org/release-group/5d6e21e1-deb5-428e-bb42-c2a567f3619b/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6356,14 +6363,14 @@
      "id": "cmichael-jackson-thriller",
      "name": "Thriller",
      "note": "Michael Jackson, 1982",
-     "img": "https://coverartarchive.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cjanet-jackson-control",
      "name": "Control",
      "note": "Janet Jackson, 1986",
-     "img": "https://coverartarchive.org/release-group/b23d3137-df51-3047-a6a5-b5efbde50f22/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6376,85 +6383,85 @@
     {
      "id": "cspice-girls-spice",
      "name": "Spice",
-     "note": "Spice Girls",
+     "note": "Spice Girls, 1996",
      "img": null,
      "sq": true
     },
     {
      "id": "cbritney-spears-baby-one-more-time",
      "name": "...Baby One More Time",
-     "note": "Britney Spears, 1999",
-     "img": "https://coverartarchive.org/release-group/faeb8741-2ca0-3ca6-8a1a-70bab1e67c82/front-250",
+     "note": "Britney Spears",
+     "img": null,
      "sq": true
     },
     {
      "id": "cbackstreet-boys-millennium",
      "name": "Millennium",
-     "note": "Backstreet Boys, 1999",
-     "img": "https://coverartarchive.org/release-group/a8fb6ac6-a659-320f-8736-87b52ad65e3a/front-250",
+     "note": "Backstreet Boys",
+     "img": null,
      "sq": true
     },
     {
      "id": "ckelly-clarkson-breakaway",
      "name": "Breakaway",
-     "note": "Kelly Clarkson, 2003",
-     "img": "https://coverartarchive.org/release-group/0d0ddce6-a611-3dc0-923c-60ac3da72ad8/front-250",
+     "note": "Kelly Clarkson",
+     "img": null,
      "sq": true
     },
     {
      "id": "clady-gaga-the-fame",
      "name": "The Fame",
      "note": "Lady Gaga, 2008",
-     "img": "https://coverartarchive.org/release-group/e5495719-b3ad-3eea-a533-fb70af43c23d/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ckaty-perry-teenage-dream",
      "name": "Teenage Dream",
      "note": "Katy Perry, 2010",
-     "img": "https://coverartarchive.org/release-group/e6f683c9-fc85-412c-a352-d6e411fc2603/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cadele-21",
      "name": "21",
      "note": "Adele, 2011",
-     "img": "https://coverartarchive.org/release-group/e4174758-d333-4a8e-a31f-dd0edd51518e/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ctaylor-swift-1989",
      "name": "1989",
      "note": "Taylor Swift, 2014",
-     "img": "https://coverartarchive.org/release-group/4d9ec1c2-58ec-48a4-aa0a-916718adead0/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cariana-grande-thank-u-next",
      "name": "Thank U, Next",
      "note": "Ariana Grande, 2019",
-     "img": "https://coverartarchive.org/release-group/485d3241-ef02-49a4-88df-a03eaa86d9cd/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cdua-lipa-future-nostalgia",
      "name": "Future Nostalgia",
-     "note": "Dua Lipa, 2020",
-     "img": "https://coverartarchive.org/release-group/aa366795-92d7-4d67-91fa-6741f82a4858/front-250",
+     "note": "Dua Lipa",
+     "img": null,
      "sq": true
     },
     {
      "id": "colivia-rodrigo-sour",
      "name": "Sour",
      "note": "Olivia Rodrigo, 2021",
-     "img": "https://coverartarchive.org/release-group/2ae2e504-7116-4b4f-b632-9748bb18ccd2/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "csabrina-carpenter-short-n-sweet",
      "name": "Short n' Sweet",
      "note": "Sabrina Carpenter, 2024",
-     "img": "https://coverartarchive.org/release-group/c8bea388-c195-4177-bf9b-7469f6e695a1/front-250",
+     "img": null,
      "sq": true
     }
    ]
@@ -6472,13 +6479,13 @@
      "id": "cthe-beatles-sgt-pepper-s-lonely-hearts-club-band",
      "name": "Sgt. Pepper's Lonely Hearts Club Band",
      "note": "The Beatles, 1967",
-     "img": "https://coverartarchive.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cthe-who-who-s-next",
      "name": "Who's Next",
-     "note": "The Who, 2023",
+     "note": "The Who",
      "img": null,
      "sq": true
     },
@@ -6486,14 +6493,14 @@
      "id": "cled-zeppelin-led-zeppelin-iv",
      "name": "Led Zeppelin IV",
      "note": "Led Zeppelin, 1971",
-     "img": "https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cthe-rolling-stones-exile-on-main-st",
      "name": "Exile on Main St.",
      "note": "The Rolling Stones, 1972",
-     "img": "https://coverartarchive.org/release-group/4838a3c9-fd2b-30a5-83eb-e32545b5d7fc/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6507,35 +6514,35 @@
      "id": "cqueen-a-night-at-the-opera",
      "name": "A Night at the Opera",
      "note": "Queen, 1975",
-     "img": "https://coverartarchive.org/release-group/6b47c9a0-b9e1-3df9-a5e8-50a6ce0dbdbd/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cbruce-springsteen-born-to-run",
      "name": "Born to Run",
      "note": "Bruce Springsteen, 1975",
-     "img": "https://coverartarchive.org/release-group/39b22944-7503-3937-8bba-09b17281cc6a/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cfleetwood-mac-rumours",
      "name": "Rumours",
      "note": "Fleetwood Mac, 1977",
-     "img": "https://coverartarchive.org/release-group/416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cac-dc-back-in-black",
      "name": "Back in Black",
      "note": "AC/DC, 1980",
-     "img": "https://coverartarchive.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cu2-the-joshua-tree",
      "name": "The Joshua Tree",
      "note": "U2, 1987",
-     "img": "https://coverartarchive.org/release-group/6f3e9fa6-be7a-3de8-a2b2-2072ece8a54d/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6549,28 +6556,28 @@
      "id": "cnirvana-nevermind",
      "name": "Nevermind",
      "note": "Nirvana, 1991",
-     "img": "https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cradiohead-ok-computer",
      "name": "OK Computer",
      "note": "Radiohead, 1997",
-     "img": "https://coverartarchive.org/release-group/b1392450-e666-3926-a536-22c65f834433/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cfoo-fighters-the-colour-and-the-shape",
      "name": "The Colour and the Shape",
      "note": "Foo Fighters, 1997",
-     "img": "https://coverartarchive.org/release-group/7822977a-984d-358d-823f-426139c0eaba/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cgreen-day-american-idiot",
      "name": "American Idiot",
      "note": "Green Day, 2004",
-     "img": "https://coverartarchive.org/release-group/de9bf827-a9b0-348b-a7c9-556c03c3fb07/front-250",
+     "img": null,
      "sq": true
     }
    ]
@@ -6587,64 +6594,64 @@
     {
      "id": "cnirvana-nevermind",
      "name": "Nevermind",
-     "note": "Nirvana, 1991",
-     "img": "https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front-250",
+     "note": "Nirvana",
+     "img": null,
      "sq": true
     },
     {
      "id": "cpearl-jam-ten",
      "name": "Ten",
-     "note": "Pearl Jam, 1991",
-     "img": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front-250",
+     "note": "Pearl Jam",
+     "img": null,
      "sq": true
     },
     {
      "id": "cdr-dre-the-chronic",
      "name": "The Chronic",
-     "note": "Dr. Dre, 1992",
-     "img": "https://coverartarchive.org/release-group/ad444843-7160-33d7-b0c9-fc99f2c14a99/front-250",
+     "note": "Dr. Dre",
+     "img": null,
      "sq": true
     },
     {
      "id": "cr-e-m-automatic-for-the-people",
      "name": "Automatic for the People",
-     "note": "R.E.M., 1992",
-     "img": "https://coverartarchive.org/release-group/c86c6af9-d10e-3079-b34b-30b682a797eb/front-250",
+     "note": "R.E.M.",
+     "img": null,
      "sq": true
     },
     {
      "id": "cthe-smashing-pumpkins-siamese-dream",
      "name": "Siamese Dream",
-     "note": "The Smashing Pumpkins, 1993",
+     "note": "The Smashing Pumpkins",
      "img": null,
      "sq": true
     },
     {
      "id": "cnas-illmatic",
      "name": "Illmatic",
-     "note": "Nas, 1994",
-     "img": "https://coverartarchive.org/release-group/28298e2c-4d70-3eed-a0f5-a3280c662b3d/front-250",
+     "note": "Nas",
+     "img": null,
      "sq": true
     },
     {
      "id": "cgreen-day-dookie",
      "name": "Dookie",
-     "note": "Green Day, 1994",
-     "img": "https://coverartarchive.org/release-group/314cffd4-daa5-3337-85e5-e54165a96113/front-250",
+     "note": "Green Day",
+     "img": null,
      "sq": true
     },
     {
      "id": "cportishead-dummy",
      "name": "Dummy",
-     "note": "Portishead, 1994",
-     "img": "https://coverartarchive.org/release-group/48140466-cff6-3222-bd55-63c27e43190d/front-250",
+     "note": "Portishead",
+     "img": null,
      "sq": true
     },
     {
      "id": "cthe-notorious-b-i-g-ready-to-die",
      "name": "Ready to Die",
-     "note": "The Notorious B.I.G., 1994",
-     "img": "https://coverartarchive.org/release-group/5afcfeac-118a-35e6-af0d-35ec9003354d/front-250",
+     "note": "The Notorious B.I.G.",
+     "img": null,
      "sq": true
     },
     {
@@ -6665,28 +6672,28 @@
      "id": "cfugees-the-score",
      "name": "The Score",
      "note": "Fugees, 1996",
-     "img": "https://coverartarchive.org/release-group/dd2203dd-a149-316b-ad7f-a303dc4fc459/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cbeck-odelay",
      "name": "Odelay",
      "note": "Beck, 1996",
-     "img": "https://coverartarchive.org/release-group/df0bfd42-78a9-40c3-a45f-a12e10d446f8/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cradiohead-ok-computer",
      "name": "OK Computer",
      "note": "Radiohead, 1997",
-     "img": "https://coverartarchive.org/release-group/b1392450-e666-3926-a536-22c65f834433/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "clauryn-hill-the-miseducation-of-lauryn-hill",
      "name": "The Miseducation of Lauryn Hill",
      "note": "Lauryn Hill, 1998",
-     "img": "https://coverartarchive.org/release-group/8691d12c-abd8-385c-b1eb-d841190124f7/front-250",
+     "img": null,
      "sq": true
     }
    ]
@@ -6704,14 +6711,14 @@
      "id": "cradiohead-kid-a",
      "name": "Kid A",
      "note": "Radiohead, 2000",
-     "img": "https://coverartarchive.org/release-group/e75c0549-ad55-39e3-8025-c72c5d4a3c5d/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "coutkast-stankonia",
      "name": "Stankonia",
      "note": "OutKast, 2000",
-     "img": "https://coverartarchive.org/release-group/00d2cd53-21c9-3738-b683-56847b7b0040/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6724,29 +6731,29 @@
     {
      "id": "cdaft-punk-discovery",
      "name": "Discovery",
-     "note": "Daft Punk, 2001",
-     "img": "https://coverartarchive.org/release-group/48117b90-a16e-34ca-a514-19c702df1158/front-250",
+     "note": "Daft Punk",
+     "img": null,
      "sq": true
     },
     {
      "id": "cthe-strokes-is-this-it",
      "name": "Is This It",
      "note": "The Strokes, 2001",
-     "img": "https://coverartarchive.org/release-group/efea26d1-a016-30f6-b8e2-bc8c02336b0a/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cjay-z-the-blueprint",
      "name": "The Blueprint",
      "note": "Jay-Z, 2001",
-     "img": "https://coverartarchive.org/release-group/11ae8c9c-27c1-3308-9761-edb87c8f54ea/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "ccoldplay-a-rush-of-blood-to-the-head",
      "name": "A Rush of Blood to the Head",
      "note": "Coldplay, 2002",
-     "img": "https://coverartarchive.org/release-group/120c786d-a3b2-3c19-b4ff-2b7b3b4435bf/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6760,7 +6767,7 @@
      "id": "cyeah-yeah-yeahs-fever-to-tell",
      "name": "Fever to Tell",
      "note": "Yeah Yeah Yeahs, 2003",
-     "img": "https://coverartarchive.org/release-group/e8e2d824-dd32-3b24-9c7c-24619fbe86a9/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6774,7 +6781,7 @@
      "id": "ckanye-west-the-college-dropout",
      "name": "The College Dropout",
      "note": "Kanye West, 2004",
-     "img": "https://coverartarchive.org/release-group/8a01217e-6947-3927-a39b-6691104694f1/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6788,7 +6795,7 @@
      "id": "cgreen-day-american-idiot",
      "name": "American Idiot",
      "note": "Green Day, 2004",
-     "img": "https://coverartarchive.org/release-group/de9bf827-a9b0-348b-a7c9-556c03c3fb07/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6802,7 +6809,7 @@
      "id": "clcd-soundsystem-sound-of-silver",
      "name": "Sound of Silver",
      "note": "LCD Soundsystem, 2007",
-     "img": "https://coverartarchive.org/release-group/5cbcdd9f-4b7d-3b3c-b9f2-6b0e75971157/front-250",
+     "img": null,
      "sq": true
     }
    ]
@@ -6827,14 +6834,14 @@
      "id": "carcade-fire-the-suburbs",
      "name": "The Suburbs",
      "note": "Arcade Fire, 2010",
-     "img": "https://coverartarchive.org/release-group/bf306022-c851-449d-a619-7864caddf5c7/front-250",
+     "img": null,
      "sq": true
     },
     {
      "id": "cadele-21",
      "name": "21",
-     "note": "Adele, 2011",
-     "img": "https://coverartarchive.org/release-group/e4174758-d333-4a8e-a31f-dd0edd51518e/front-250",
+     "note": "Adele",
+     "img": null,
      "sq": true
     },
     {
@@ -6854,8 +6861,8 @@
     {
      "id": "cvampire-weekend-modern-vampires-of-the-city",
      "name": "Modern Vampires of the City",
-     "note": "Vampire Weekend, 2013",
-     "img": "https://coverartarchive.org/release-group/eb143c5a-9a85-4bce-a78c-f7faf72c0169/front-250",
+     "note": "Vampire Weekend",
+     "img": null,
      "sq": true
     },
     {
@@ -6911,7 +6918,7 @@
      "id": "cbillie-eilish-when-we-all-fall-asleep-where-do-we-go",
      "name": "When We All Fall Asleep, Where Do We Go?",
      "note": "Billie Eilish, 2019",
-     "img": "https://coverartarchive.org/release-group/72375978-a9a1-4254-b957-85565c716b7e/front-250",
+     "img": null,
      "sq": true
     },
     {
@@ -6942,8 +6949,8 @@
     {
      "id": "cneil-young-harvest",
      "name": "Harvest",
-     "note": "Neil Young, 1972",
-     "img": "https://coverartarchive.org/release-group/b25419cf-71bf-3a54-8cd4-2161c61056a0/front-250",
+     "note": "Neil Young",
+     "img": null,
      "sq": true
     },
     {
@@ -6956,8 +6963,8 @@
     {
      "id": "cbryan-adams-reckless",
      "name": "Reckless",
-     "note": "Bryan Adams, 1984",
-     "img": "https://coverartarchive.org/release-group/fe1d2bcd-cdb6-333b-b2c6-8389e5890f04/front-250",
+     "note": "Bryan Adams",
+     "img": null,
      "sq": true
     },
     {
@@ -15412,12 +15419,6 @@
      "poster": "/hPtU8FTFMOneRQg7LQQdkeakJOe.jpg"
     },
     {
-     "id": "p1127887",
-     "name": "Benedict Bridgerton",
-     "note": "Luke Thompson",
-     "poster": "/2MG3W8vmwYLcZaZzARv5O7GaLe2.jpg"
-    },
-    {
      "id": "p1439488",
      "name": "Eloise Bridgerton",
      "note": "Claudia Jessie",
@@ -15442,22 +15443,28 @@
      "poster": "/4dsLkxU3Vcw1P97JoyGWlbYhV1h.jpg"
     },
     {
-     "id": "p1267240",
-     "name": "Penelope Featherington",
-     "note": "Nicola Coughlan",
-     "poster": "/bhbFv73vlUM0hXlDdAGDrBBb40x.jpg"
-    },
-    {
      "id": "p1856875",
      "name": "Queen Charlotte",
      "note": "Golda Rosheuvel",
      "poster": "/nlSIvTWzMEzZGljKYgpZxGcsJtv.jpg"
     },
     {
+     "id": "p1127887",
+     "name": "Benedict Bridgerton",
+     "note": "Luke Thompson",
+     "poster": "/2MG3W8vmwYLcZaZzARv5O7GaLe2.jpg"
+    },
+    {
+     "id": "p1267240",
+     "name": "Penelope Featherington",
+     "note": "Nicola Coughlan",
+     "poster": "/bhbFv73vlUM0hXlDdAGDrBBb40x.jpg"
+    },
+    {
      "id": "p1794961",
      "name": "Colin Bridgerton",
      "note": "Luke Newton",
-     "poster": "/vslRejwgDfzxRYa7y8a3aWfpHkL.jpg"
+     "poster": "/zrSNPb2qhLjjvvQefSVOV8FMVqD.jpg"
     },
     {
      "id": "p6416",
@@ -15511,7 +15518,7 @@
      "id": "p2611199",
      "name": "Sophie Baek",
      "note": "Yerin Ha",
-     "poster": "/AkEtAVGm0aNSoEYGYFH8KjFZaI7.jpg"
+     "poster": "/lr3GpNtvQwTDuVfZApPi4AcFog8.jpg"
     }
    ]
   },
@@ -15991,7 +15998,7 @@
      "id": "m44214",
      "name": "Black Swan",
      "note": "2010",
-     "poster": "/viWheBd44bouiLCHgNMvahLThqx.jpg"
+     "poster": "/6WWLh04qBKbHE1e0MVYuJbnDy7q.jpg"
     },
     {
      "id": "m70981",
@@ -16015,7 +16022,7 @@
      "id": "m381288",
      "name": "Split",
      "note": "2017",
-     "poster": "/ow2BSQGKJtZpH2zZY1rmX8eXKAi.jpg"
+     "poster": "/8pofyjXGjsSMqX4P9fZVeFDOXmk.jpg"
     },
     {
      "id": "m419430",
@@ -16603,7 +16610,7 @@
      "id": "m11631",
      "name": "Mamma Mia!",
      "note": "2008",
-     "poster": "/xYLiCWmAMHJubx5jNZ7HuXKjAbV.jpg"
+     "poster": "/k6sGwcBczczqijXY4yKrkLgkygI.jpg"
     },
     {
      "id": "m46195",
@@ -16832,10 +16839,10 @@
      "poster": "/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg"
     },
     {
-     "id": "m316029",
-     "name": "The Greatest Showman",
-     "note": "2017",
-     "poster": "/b9CeobiihCx1uG1tpw8hXmpi7nm.jpg"
+     "id": "m381284",
+     "name": "Hidden Figures",
+     "note": "2016",
+     "poster": "/9lfz2W2uGjyow3am00rsPJ8iOyq.jpg"
     },
     {
      "id": "m424694",
@@ -17464,7 +17471,7 @@
      "id": "bthe-cuckoo-s-calling-robert-galbraith",
      "name": "The Cuckoo's Calling",
      "note": "Robert Galbraith",
-     "img": "https://covers.openlibrary.org/b/id/15284794-M.jpg"
+     "img": "https://covers.openlibrary.org/b/id/7261207-M.jpg"
     },
     {
      "id": "bbig-little-lies-liane-moriarty",
@@ -17505,8 +17512,7 @@
     {
      "id": "bthe-guest-list-lucy-foley",
      "name": "The Guest List",
-     "note": "Lucy Foley",
-     "img": "https://covers.openlibrary.org/b/id/10096112-M.jpg"
+     "note": "Lucy Foley"
     },
     {
      "id": "bthe-thursday-murder-club-richard-osman",
@@ -18932,7 +18938,7 @@
      "id": "m1422",
      "name": "The Departed",
      "note": "2006",
-     "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+     "poster": "/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg"
     },
     {
      "id": "m1372",
@@ -19235,7 +19241,7 @@
      "id": "m1422",
      "name": "The Departed",
      "note": "2006",
-     "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+     "poster": "/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg"
     },
     {
      "id": "m298",
@@ -19253,7 +19259,7 @@
      "id": "m39538",
      "name": "Contagion",
      "note": "2011",
-     "poster": "/2xYil8iO3uaNncmTTMxKbwV3MP.jpg"
+     "poster": "/qL0IooP0bjXy0KXl9KEyPo22ll0.jpg"
     },
     {
      "id": "m68724",
@@ -19354,7 +19360,7 @@
      "id": "m11631",
      "name": "Mamma Mia!",
      "note": "2008",
-     "poster": "/xYLiCWmAMHJubx5jNZ7HuXKjAbV.jpg"
+     "poster": "/k6sGwcBczczqijXY4yKrkLgkygI.jpg"
     },
     {
      "id": "m24803",
@@ -20928,7 +20934,7 @@
      "id": "m577922",
      "name": "Tenet",
      "note": "2020",
-     "poster": "/rrKH3VhHssGTCfPuaEQkxvEoElv.jpg"
+     "poster": "/k68nPLbIST6NP96JmTxmZijEvCA.jpg"
     },
     {
      "id": "m872585",
@@ -22315,7 +22321,7 @@
      "id": "m21484",
      "name": "Possession",
      "note": "1981",
-     "poster": "/A9bnRn05riOKWftvQlLKa2gl51n.jpg"
+     "poster": "/lUFZsUuJ0YyhBXH8D2BFUd6wODm.jpg"
     },
     {
      "id": "m85",
@@ -24246,7 +24252,7 @@
      "id": "m107",
      "name": "Snatch",
      "note": "2000",
-     "poster": "/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg"
+     "poster": "/kJZoAHq1SLDdWjeNGtlHAnGpmFV.jpg"
     },
     {
      "id": "m641",
@@ -24858,7 +24864,7 @@
      "id": "m1422",
      "name": "The Departed",
      "note": "2006",
-     "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+     "poster": "/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg"
     },
     {
      "id": "m1417",
@@ -25069,12 +25075,6 @@
      "poster": "/e3DXXLJHGqMx9yYpXsql1XNljmM.jpg"
     },
     {
-     "id": "m10527",
-     "name": "Madagascar: Escape 2 Africa",
-     "note": "2008",
-     "poster": "/agRbLOHgN46TQO4YdKR462iR7To.jpg"
-    },
-    {
      "id": "m12405",
      "name": "Slumdog Millionaire",
      "note": "2008",
@@ -25085,6 +25085,12 @@
      "name": "Twilight",
      "note": "2008",
      "poster": "/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg"
+    },
+    {
+     "id": "m10201",
+     "name": "Yes Man",
+     "note": "2008",
+     "poster": "/8Vk2nQF1kY34x53YnWd5zDaTht.jpg"
     },
     {
      "id": "m13223",
@@ -25298,7 +25304,7 @@
      "id": "m44214",
      "name": "Black Swan",
      "note": "2010",
-     "poster": "/viWheBd44bouiLCHgNMvahLThqx.jpg"
+     "poster": "/6WWLh04qBKbHE1e0MVYuJbnDy7q.jpg"
     }
    ]
   },
@@ -25921,7 +25927,7 @@
      "id": "m381288",
      "name": "Split",
      "note": "2017",
-     "poster": "/ow2BSQGKJtZpH2zZY1rmX8eXKAi.jpg"
+     "poster": "/8pofyjXGjsSMqX4P9fZVeFDOXmk.jpg"
     },
     {
      "id": "m324552",
@@ -26402,7 +26408,7 @@
      "id": "m1422",
      "name": "The Departed",
      "note": "2006",
-     "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+     "poster": "/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg"
     },
     {
      "id": "m6977",
